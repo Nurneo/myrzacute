@@ -5,8 +5,8 @@ import { Link, useLocation } from 'react-router-dom';
 import { ChevronLeft } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import GlassHeartsBackground from '@/components/GlassHeartsBackground';
-import GlassAutumnLeavesBackground from '@/components/GlassAutumnLeavesBackground';
-import FallingAutumnLeaves from '@/components/FallingAutumnLeaves';
+import GlassSnowBackground from '@/components/GlassSnowBackground';
+import FallingSnow from '@/components/FallingSnow';
 
 interface PageContainerProps {
   children: React.ReactNode;
@@ -50,12 +50,12 @@ const PageContainer = ({ children, className = "", useWallpaper = false, disable
         />
       )}
 
-      {/* Persistent Glass Hearts & Autumn Background Layers */}
+      {/* Persistent Glass Hearts & Snow Background Layers */}
       <GlassHeartsBackground />
-      <GlassAutumnLeavesBackground />
+      <GlassSnowBackground />
 
-      {/* Gentle Falling Autumn Leaves Overlay */}
-      <FallingAutumnLeaves />
+      {/* Gentle Falling Snow Overlay */}
+      <FallingSnow />
 
       {showBackButton && (
         <div className="w-full max-w-md mx-auto px-6 pt-6 relative z-50">

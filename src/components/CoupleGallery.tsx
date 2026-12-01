@@ -179,6 +179,7 @@ const CoupleGallery: React.FC = () => {
               <img
                 src={currentPhoto}
                 alt=""
+                decoding="async"
                 onError={() => setImgError(true)}
                 onClick={() => !isSafeMode && setIsLightboxOpen(true)}
                 className={cn(

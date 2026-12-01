@@ -2,6 +2,7 @@ export interface DailyMessage {
   date: string; // Format: YYYY-MM-DD
   title: string;
   message: string;
+  hideSecondLine?: boolean;
 }
 
 export type PickupLine = string;

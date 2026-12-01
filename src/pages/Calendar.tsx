@@ -6,6 +6,7 @@ import { Heart, Lock, Unlock, Sparkles, ChevronLeft, ChevronRight } from 'lucide
 import { dailyMessages } from '@/content';
 import { useLang } from '@/context/LanguageContext';
 import PrivacyTextMask from '@/components/PrivacyTextMask';
+import DailyMessageText from '@/components/DailyMessageText';
 import { translations, t } from '@/content/translations';
 import { cn } from '@/lib/utils';
 import FeedbackModal from '@/components/FeedbackModal';
@@ -357,8 +358,13 @@ const CalendarPage = () => {
                       <Sparkles size={13} className="text-primary" />
                     </div>
                     <div className="bg-primary/10 border-[3px] border-border rounded-2xl p-4">
-                      <p className="text-sm text-foreground font-medium leading-relaxed text-center">
-                        &ldquo;<PrivacyTextMask textLength={dailyContent.message.length}>{dailyContent.message}</PrivacyTextMask>&rdquo;
+                      <p className="text-sm text-foreground font-medium leading-relaxed text-center whitespace-pre-line">
+                        <DailyMessageText
+                          message={dailyContent.message}
+                          hideSecondLine={dailyContent.hideSecondLine}
+                          resetKey={selectedDateString}
+                          hintAlign="center"
+                        />
                       </p>
                     </div>
                   </div>

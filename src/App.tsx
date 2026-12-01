@@ -7,7 +7,7 @@ import { ThemeProvider } from "next-themes";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { NotificationManager } from "@/components/NotificationManager";
 
-const Home = lazy(() => import("./pages/Home"));
+import Home from "./pages/Home";
 const CalendarPage = lazy(() => import("./pages/Calendar"));
 const PickupLinesPage = lazy(() => import("./pages/PickupLines"));
 const RoastsPage = lazy(() => import("./pages/Roasts"));
@@ -51,9 +51,9 @@ const RouteFallback = () => (
   </div>
 );
 
-const SPLASH_VISIBLE_MS = 220;
-const SPLASH_TEXT_EXIT_MS = 120;
-const SPLASH_BG_EXIT_MS = 220;
+const SPLASH_VISIBLE_MS = 100;
+const SPLASH_TEXT_EXIT_MS = 80;
+const SPLASH_BG_EXIT_MS = 140;
 
 import ErrorBoundary from "@/components/ErrorBoundary";
 
